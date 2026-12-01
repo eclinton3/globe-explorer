@@ -56,9 +56,3 @@ H2 console: http://localhost:8080/h2-console (JDBC URL `jdbc:h2:file:~/globe-exp
                             (pins/popup/focus mode drawn on the map), palette (map colors),
                             sortPlaces, resizeImage
       styles.css            tokens, then sections in page order; media queries at the bottom
-
-## Ideas
-
-1. Real random drops on land (Natural Earth polygons + JTS)
-2. "Tell me about this place" via the Claude API
-3. Countries-visited percentage, antipode finder
